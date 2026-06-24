@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ilusões de Óptica e o Cérebro</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #0f172a;
+      color: white;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #1e293b;
+      padding: 25px;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 25px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    button {
+      padding: 10px 15px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background: #38bdf8;
+      color: black;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    .illusion {
+      width: 100%;
+      height: 180px;
+      margin-top: 15px;
+      background: repeating-linear-gradient(
+        45deg,
+        black,
+        black 10px,
+        white 10px,
+        white 20px
+      );
+      filter: contrast(200%);
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .highlight {
+      color: #38bdf8;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>🧠 Como o cérebro nos engana</h1>
+  <p>Ilusões de ótica e os segredos da nossa percepção</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>👀 O que são ilusões de ótica?</h2>
+    <p>
+      Ilusões de ótica são imagens ou situações que enganam o nosso cérebro.
+      Mesmo que nossos olhos vejam algo, o cérebro pode interpretar de forma errada.
+    </p>
+    <p>
+      Isso acontece porque o cérebro não “vê” o mundo diretamente — ele <span class="highlight">interpreta sinais visuais</span>.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>🧠 Por que o cérebro erra?</h2>
+    <p>
+      O cérebro humano é muito rápido e tenta economizar energia.
+      Para isso, ele usa experiências anteriores e “chutes” para interpretar o que está vendo.
+    </p>
+    <p>
+      O problema é que, em algumas situações, esses “atalhos mentais” acabam criando ilusões.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>🎯 Exemplo interativo</h2>
+    <p>Clique no botão para ver uma ilusão simples 👇</p>
+
+    <button onclick="toggleIllusion()">Ativar / Desativar ilusão</button>
+
+    <div id="illusionBox" class="illusion hidden"></div>
+  </div>
+
+  <div class="card">
+    <h2>🎨 Tipos de ilusões de ótica</h2>
+    <ul>
+      <li><b>Ilusões de cor:</b> cores que parecem diferentes dependendo do fundo</li>
+      <li><b>Ilusões de tamanho:</b> objetos parecem maiores ou menores do que são</li>
+      <li><b>Ilusões de movimento:</b> imagens estáticas parecem se mexer</li>
+      <li><b>Ilusões de perspectiva:</b> o cérebro interpreta profundidade errada</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🧪 Curiosidade</h2>
+    <p>
+      Alguns cientistas usam ilusões de ótica para estudar como o cérebro funciona.
+      Isso ajuda até em áreas como psicologia, design e até inteligência artificial.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>📌 Conclusão</h2>
+    <p>
+      As ilusões de ótica mostram que nossa visão não é perfeita.
+      O cérebro está sempre tentando “entender” o mundo — e às vezes ele se engana.
+    </p>
+  </div>
+
+</div>
+
+<script>
+  function toggleIllusion() {
+    const box = document.getElementById("illusionBox");
+    box.classList.toggle("hidden");
+  }
+</script>
+
+</body>
+</html>
